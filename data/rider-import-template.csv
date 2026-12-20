@@ -1,0 +1,4 @@
+uci_rider_id,full_name,nationality,pro_team,uci_rank_2026,excluded_from_draft
+,Example Rider,Country,Team Name,100,false
+,Tadej Pogačar,Slovenia,Team UAE,1,true
+
